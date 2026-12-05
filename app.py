@@ -2,52 +2,56 @@ import streamlit as st
 import pickle
 from text_cleaning import clean_text
 
-# Page configuration
+# Load trained model
+with open("complaint_model.pkl", "rb") as file:
+    model = pickle.load(file)
+
+# Page settings
 st.set_page_config(
-    page_title=" Customer Complaint Classifier",
-    page_icon="📋",
+    page_title="Customer Complaint Classifier",
+    page_icon="📩",
     layout="centered"
 )
 
-# Load trained model
-@st.cache_resource
-def load_model():
-    with open("complaint_model.pkl", "rb") as file:
-        return pickle.load(file)
-
-model = load_model()
-# Application heading
-st.title("📋 Customer Complaint Classifier ")
+# Page title
+st.title("📩 Customer Complaint Classification System")
 
 st.write(
-    "Enter your electricity complaint below. "
-    "Our Machine Learning model will predict its category."
+    "Enter your electricity complaint below "
+    "and the system will predict its category."
 )
 
 # Complaint input
 complaint = st.text_area(
-    "Enter Your Complaint",
-    placeholder="Example: My electricity bill is too high"
+    "Enter Your Complaint:",
+    placeholder="Example: my electricity bill is to high"
 )
 
 # Predict button
 if st.button("Predict Complaint"):
 
-    if complaint.strip():
+    if complaint.strip() == "":
+        st.warning("Please enter a complaint first.")
 
-        # Clean complaint
+    else:
+        # Clean complaint text
         cleaned_complaint = clean_text(complaint)
 
         # Predict category
-        prediction = model.predict([cleaned_complaint])
+        prediction = model.predict([cleaned_complaint])[0]
 
-        # Display result
-        st.success("Complaint Classified Successfully!")
+        # Display results
+        st.success("Prediction Completed Successfully!")
 
         st.subheader("Prediction Result")
-        st.write("**Complaint:**", complaint)
-        st.write("**Cleaned Text:**", cleaned_complaint)
-        st.write("**Predicted Category:**", prediction[0])
 
-    else:
-        st.warning("Please enter a complaint first.")
+        st.write("**Original Complaint:**")
+        st.write(complaint)
+
+        st.write("**Cleaned Complaint:**")
+        st.write(cleaned_complaint)
+
+        st.write("**Predicted Category:**")
+
+        st.info(prediction.replace("_", " ").title())
+
