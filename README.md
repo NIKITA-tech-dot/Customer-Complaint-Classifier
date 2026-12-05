@@ -21,6 +21,7 @@ Customer Complaint Classifier is a Machine Learning-based web application that a
 - "text_cleaning.py" – Text preprocessing
 - "train.py"-Train ml model
 - "complaint_model.pkl" – Trained ML model
+- "app.py" – Streamlit web application
   
 # How to Run
 1. Clone the repository.
