@@ -28,23 +28,18 @@ df = df.dropna(subset=["message", "category"]).copy()
 df["cleaned_text"] = df["message"].apply(
     lambda x: clean_text(str(x))
 )
-
 df["category"] = df["category"].astype(str).str.strip()
 
 # Remove empty messages
 df = df[df["cleaned_text"].str.strip() != ""]
-
 print("\nCleaned Dataset:")
 print(df[["message", "cleaned_text", "category"]].head())
-
 
 # STEP 4: Separate input and output
 X = df["cleaned_text"]
 y = df["category"]
 
-
 # STEP 5: Split dataset (80% training, 20% testing)
-
 stratify_data = y if (
     y.value_counts().min() >= 2
     and int(0.2 * len(y)) >= y.nunique()
@@ -67,33 +62,26 @@ X_train, X_test, y_train, y_test, original_train, original_test = (
 print("\nTraining Records:", len(X_train))
 print("Testing Records:", len(X_test))
 
-
 # STEP 6: Create TF-IDF + Logistic Regression pipeline
 model = Pipeline([
     ("tfidf", TfidfVectorizer()),
     ("classifier", LogisticRegression(max_iter=1000))
 ])
 
-
 # STEP 7: Train model
 model.fit(X_train, y_train)
-
 print("\nModel Training Completed Successfully!")
-
 
 # STEP 8: Predict test data
 predictions = model.predict(X_test)
 
-
 # STEP 9: Calculate accuracy
 accuracy = accuracy_score(y_test, predictions)
-
 print("\nModel Accuracy:", round(accuracy * 100, 2), "%")
 
 
 # STEP 10: Classification report
 print("\nClassification Report:")
-
 print(classification_report(
     y_test,
     predictions,
@@ -102,7 +90,6 @@ print(classification_report(
 
 
 # STEP 11: Confusion Matrix
-
 cm = confusion_matrix(
     y_test,
     predictions,
@@ -119,7 +106,6 @@ disp = ConfusionMatrixDisplay(
 
 # Create centred confusion matrix
 fig, ax = plt.subplots(figsize=(9, 7))
-
 disp.plot(
     cmap="Blues",
     xticks_rotation=45,
@@ -133,7 +119,6 @@ ax.set_title(
     fontweight="bold",
     pad=20
 )
-
 ax.set_xlabel("Predicted Category", fontsize=12)
 ax.set_ylabel("Actual Category", fontsize=12)
 
@@ -149,7 +134,6 @@ fig.savefig(
 
 plt.show()
 plt.close(fig)
-
 print("\nConfusion Matrix Saved Successfully!")
 
 
@@ -199,7 +183,6 @@ wrong_predictions.head(3).to_csv(
     "wrong_predictions.csv",
     index=False
 )
-
 
 # STEP 13: Save trained model
 
