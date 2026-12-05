@@ -1,0 +1,401 @@
+ticket_id,message,category
+T0001,no electricity since morning,no_supply
+T0002,"hello, no supply after the storm thank you",no_supply
+T0003,kindly frequent power cuts in our society pls resolve,no_supply
+T0004,"hello, frequent power cuts in our society !!",no_supply
+T0005,kindly last month paid but still showing pending,billing
+T0006,kindly got double bill for same month at Thakurli,billing
+T0007,"hello, meter box is broken thank you",meter_fault
+T0008,sir whole area has no power at Thakurli,no_supply
+T0009,kindly bill not received this month pls resolve,billing
+T0010,why my bill increased suddenly in Dombivli,billing
+T0011,Bijli chali gayi abhi tak nahi aayi,no_supply
+T0012,Sir frequent power cuts in our society !!,no_supply
+T0013,bill aaya bahut zyada hai since 2 days,billing
+T0014,urgent connection transfer to my name at Thakurli,new_connection
+T0015,No supply after the storm in dombivli,no_supply
+T0016,Meter not working in dombivli,meter_fault
+T0017,meter seal broken please check,meter_fault
+T0018,Please help staff was rude on phone asap,other
+T0019,Please help online payment done but bill not updated !!,billing
+T0020,please help power gone only in my flat !!,no_supply
+T0021,please help meter jal gaya hai flat 302,meter_fault
+T0022,"hello, applied for connection 2 weeks ago no update thank you",new_connection
+T0023,kindly online payment done but bill not updated at Thakurli,billing
+T0024,kindly meter jumping very fast thank you,meter_fault
+T0025,sir light nahi hai 4 ghante se asap,no_supply
+T0026,bill amount is wrong please check asap,billing
+T0027,Whole area has no power pls resolve,no_supply
+T0028,sir meter running even when main switch off pls resolve,meter_fault
+T0029,Meter jumping very fast please,meter_fault
+T0030,SIR BILL AAYA BAHUT ZYADA HAI IN DOMBIVLI,billing
+T0031,PLEASE HELP POWER CUT IN OUR BUILDING SINCE LAST NIGHT !!,no_supply
+T0032,KINDLY WANT TO CHANGE MY MOBILE NUMBER AT THAKURLI,other
+T0033,please help meter box is broken flat 302,meter_fault
+T0034,"Hello, new connection request status since 2 days",new_connection
+T0035,kindly meter is showing error code in Dombivli,meter_fault
+T0036,meter seal broken please check,meter_fault
+T0037,kindly light nahi hai 4 ghante se asap,no_supply
+T0038,need three phase connection for factory please,new_connection
+T0039,"hello, how to download old bills pls resolve",other
+T0040,Urgent complaint number not received asap,other
+T0041,urgent power cut in our building since last night please,no_supply
+T0042,bill amount is wrong please check since 2 days,billing
+T0043,Frequent power cuts in our society in dombivli,no_supply
+T0044,transformer blast no light in lane pls resolve,no_supply
+T0045,kindly meter jumping very fast flat 302,meter_fault
+T0046,please help meter jal gaya hai thank you,meter_fault
+T0047,please help new flat need electricity connection flat 302,new_connection
+T0048,bill amount is wrong please check !!,billing
+T0049,please help no electricity since morning pls resolve,no_supply
+T0050,SIR NEED THREE PHASE CONNECTION FOR FACTORY ASAP,new_connection
+T0051,URGENT WHY MY BILL INCREASED SUDDENLY IN DOMBIVLI,billing
+T0052,"hello, want to change my mobile number in Dombivli",other
+T0053,power gone only in my flat !!,no_supply
+T0054,Kindly bill me extra charges laga diye at thakurli,billing
+T0055,Kindly change name on account at thakurli,other
+T0056,sir light gayi hai kab aayegi,no_supply
+T0057,Sir meter is showing error code in dombivli,meter_fault
+T0058,new connection request status asap,new_connection
+T0059,please help no supply after the storm thank you,no_supply
+T0060,"hello, meter seal broken please check flat 302",meter_fault
+T0061,kindly street light not working near school asap,other
+T0062,Transformer blast no light in lane in dombivli,no_supply
+T0063,power cut in our building since last night thank you,no_supply
+T0064,urgent reading not taken for 3 months,meter_fault
+T0065,please help meter jumping very fast in Dombivli,meter_fault
+T0066,Urgent want new connection for my shop at thakurli,new_connection
+T0067,urgent need three phase connection for factory flat 302,new_connection
+T0068,Please help online payment done but bill not updated flat 302,billing
+T0069,sir online payment done but bill not updated flat 302,billing
+T0070,Please help meter jumping very fast thank you,meter_fault
+T0071,BILL KA AMOUNT GALAT HAI PLEASE CORRECT AT THAKURLI,billing
+T0072,please help change name on account,other
+T0073,KINDLY NO SUPPLY AFTER THE STORM IN DOMBIVLI,no_supply
+T0074,KINDLY NEW FLAT NEED ELECTRICITY CONNECTION PLS RESOLVE,new_connection
+T0075,want to give feedback flat 302,other
+T0076,sir bill ka amount galat hai please correct thank you,billing
+T0077,Urgent meter not working pls resolve,meter_fault
+T0078,meter seal broken please check in Dombivli,meter_fault
+T0079,sir want to change my mobile number pls resolve,other
+T0080,kindly transformer blast no light in lane flat 302,no_supply
+T0081,"hello, bill aaya bahut zyada hai asap",billing
+T0082,Power cut in our building since last night please,no_supply
+T0083,kindly meter display blank asap,meter_fault
+T0084,urgent bijli chali gayi abhi tak nahi aayi asap,no_supply
+T0085,sir bill ka amount galat hai please correct since 2 days,billing
+T0086,Sir bijli chali gayi abhi tak nahi aayi in dombivli,no_supply
+T0087,"hello, frequent power cuts in our society at Thakurli",no_supply
+T0088,sir meter seal broken please check since 2 days,meter_fault
+T0089,sir connection transfer to my name at Thakurli,new_connection
+T0090,URGENT LIGHT GAYI HAI KAB AAYEGI THANK YOU,no_supply
+T0091,"hello, bill aaya bahut zyada hai please",billing
+T0092,"Hello, meter jal gaya hai in dombivli",meter_fault
+T0093,"Hello, meter is showing error code asap",meter_fault
+T0094,Please help bill amount is wrong please check asap,billing
+T0095,KINDLY WANT TO GIVE FEEDBACK !!,other
+T0096,sir connection transfer to my name in Dombivli,new_connection
+T0097,please help office timing kya hai please,other
+T0098,KINDLY NO SUPPLY AFTER THE STORM,no_supply
+T0099,Please help bill not received this month flat 302,billing
+T0100,sir frequent power cuts in our society pls resolve,no_supply
+T0101,"Hello, why my bill increased suddenly since 2 days",billing
+T0102,URGENT WHY MY BILL INCREASED SUDDENLY IN DOMBIVLI,billing
+T0103,power gone only in my flat asap,no_supply
+T0104,kindly meter jumping very fast pls resolve,meter_fault
+T0105,Please help meter seal broken please check in dombivli,meter_fault
+T0106,Please help bill amount is wrong please check in dombivli,billing
+T0107,want to change my mobile number please,other
+T0108,kindly meter seal broken please check please,meter_fault
+T0109,bill aaya bahut zyada hai !!,billing
+T0110,please help meter running even when main switch off at Thakurli,meter_fault
+T0111,urgent why my bill increased suddenly in Dombivli,billing
+T0112,URGENT BIJLI CHALI GAYI ABHI TAK NAHI AAYI IN DOMBIVLI,no_supply
+T0113,need three phase connection for factory pls resolve,new_connection
+T0114,sir bill me extra charges laga diye please,billing
+T0115,"hello, online payment done but bill not updated in Dombivli",billing
+T0116,please help connection transfer to my name,new_connection
+T0117,please help documents needed for new connection pls resolve,new_connection
+T0118,sir whole area has no power,no_supply
+T0119,kindly meter reading is wrong in Dombivli,meter_fault
+T0120,sir street light not working near school !!,other
+T0121,kindly online payment done but bill not updated please,billing
+T0122,please help complaint number not received,other
+T0123,please help power gone only in my flat at Thakurli,no_supply
+T0124,PLEASE HELP LIGHT NAHI HAI 4 GHANTE SE IN DOMBIVLI,no_supply
+T0125,online payment done but bill not updated at Thakurli,billing
+T0126,"hello, bill me extra charges laga diye !!",billing
+T0127,KINDLY READING NOT TAKEN FOR 3 MONTHS PLEASE,meter_fault
+T0128,urgent my bill is too high this month asap,billing
+T0129,sir light nahi hai 4 ghante se flat 302,no_supply
+T0130,please help bill not received this month since 2 days,billing
+T0131,want to give feedback,other
+T0132,sir power gone only in my flat thank you,no_supply
+T0133,sir street light not working near school thank you,other
+T0134,PLEASE HELP MY BILL IS TOO HIGH THIS MONTH ASAP,billing
+T0135,urgent naya connection chahiye ghar ke liye pls resolve,new_connection
+T0136,"hello, meter seal broken please check",meter_fault
+T0137,"Hello, meter is showing error code since 2 days",meter_fault
+T0138,please help meter seal broken please check thank you,meter_fault
+T0139,Urgent power cut in our building since last night !!,no_supply
+T0140,applied for connection 2 weeks ago no update !!,new_connection
+T0141,Please help want to change my mobile number flat 302,other
+T0142,sir meter seal broken please check !!,meter_fault
+T0143,why my bill increased suddenly please,billing
+T0144,kindly naya connection chahiye ghar ke liye since 2 days,new_connection
+T0145,Urgent reading not taken for 3 months pls resolve,meter_fault
+T0146,Sir got double bill for same month thank you,billing
+T0147,sir got double bill for same month flat 302,billing
+T0148,want to change my mobile number !!,other
+T0149,Kindly bill aaya bahut zyada hai thank you,billing
+T0150,HOW TO APPLY FOR NEW METER SINCE 2 DAYS,new_connection
+T0151,Please help meter running even when main switch off please,meter_fault
+T0152,kindly got double bill for same month flat 302,billing
+T0153,sir want new connection for my shop in Dombivli,new_connection
+T0154,meter display blank since 2 days,meter_fault
+T0155,urgent power cut in our building since last night at Thakurli,no_supply
+T0156,kindly office timing kya hai since 2 days,other
+T0157,urgent meter not working !!,meter_fault
+T0158,"hello, how to download old bills since 2 days",other
+T0159,"HELLO, BILL AMOUNT IS WRONG PLEASE CHECK",billing
+T0160,KINDLY BILL AMOUNT IS WRONG PLEASE CHECK PLS RESOLVE,billing
+T0161,sir how to apply for new meter,new_connection
+T0162,bill ka amount galat hai please correct !!,billing
+T0163,urgent bill not received this month in Dombivli,billing
+T0164,urgent naya connection chahiye ghar ke liye thank you,new_connection
+T0165,URGENT METER SEAL BROKEN PLEASE CHECK AT THAKURLI,meter_fault
+T0166,"hello, no supply after the storm asap",no_supply
+T0167,power gone only in my flat !!,no_supply
+T0168,please help light gayi hai kab aayegi pls resolve,no_supply
+T0169,sir why my bill increased suddenly thank you,billing
+T0170,kindly new connection request status thank you,new_connection
+T0171,please help power cut in our building since last night !!,no_supply
+T0172,Please help got double bill for same month at thakurli,billing
+T0173,Urgent bill ka amount galat hai please correct,billing
+T0174,please help wire hanging low on road,other
+T0175,"hello, last month paid but still showing pending !!",billing
+T0176,Solar panel net metering information !!,other
+T0177,kindly meter display blank flat 302,meter_fault
+T0178,sir how to download old bills in Dombivli,other
+T0179,"hello, my bill is too high this month at Thakurli",billing
+T0180,Sir no electricity since morning flat 302,no_supply
+T0181,SIR LIGHT GAYI HAI KAB AAYEGI !!,no_supply
+T0182,bijli chali gayi abhi tak nahi aayi please,no_supply
+T0183,kindly want to change my mobile number in Dombivli,other
+T0184,please help want to give feedback please,other
+T0185,sir power gone only in my flat in Dombivli,no_supply
+T0186,how to download old bills thank you,other
+T0187,Kindly light gayi hai kab aayegi flat 302,no_supply
+T0188,urgent meter jumping very fast pls resolve,meter_fault
+T0189,urgent office timing kya hai since 2 days,other
+T0190,sir office timing kya hai thank you,other
+T0191,Kindly online payment done but bill not updated since 2 days,billing
+T0192,kindly meter is showing error code thank you,meter_fault
+T0193,"hello, last month paid but still showing pending asap",billing
+T0194,kindly got double bill for same month at Thakurli,billing
+T0195,naya connection chahiye ghar ke liye flat 302,new_connection
+T0196,urgent last month paid but still showing pending thank you,billing
+T0197,NEW FLAT NEED ELECTRICITY CONNECTION,new_connection
+T0198,METER RUNNING EVEN WHEN MAIN SWITCH OFF ASAP,meter_fault
+T0199,Got double bill for same month,billing
+T0200,kindly light gayi hai kab aayegi,no_supply
+T0201,please help meter running even when main switch off !!,meter_fault
+T0202,sir got double bill for same month in Dombivli,billing
+T0203,urgent meter jal gaya hai !!,meter_fault
+T0204,Urgent light gayi hai kab aayegi pls resolve,no_supply
+T0205,please help power gone only in my flat flat 302,no_supply
+T0206,please help transformer blast no light in lane pls resolve,no_supply
+T0207,sir frequent power cuts in our society in Dombivli,no_supply
+T0208,light gayi hai kab aayegi please,no_supply
+T0209,meter display blank since 2 days,meter_fault
+T0210,bill me extra charges laga diye please,billing
+T0211,got double bill for same month please,billing
+T0212,sir wire hanging low on road since 2 days,other
+T0213,kindly frequent power cuts in our society in Dombivli,no_supply
+T0214,kindly transformer blast no light in lane asap,no_supply
+T0215,Sir last month paid but still showing pending thank you,billing
+T0216,please help naya connection chahiye ghar ke liye in Dombivli,new_connection
+T0217,temporary connection for wedding function,new_connection
+T0218,"hello, meter display blank please",meter_fault
+T0219,kindly new flat need electricity connection !!,new_connection
+T0220,sir meter reading is wrong flat 302,meter_fault
+T0221,"hello, bijli chali gayi abhi tak nahi aayi at Thakurli",no_supply
+T0222,sir got double bill for same month since 2 days,billing
+T0223,bill me extra charges laga diye !!,billing
+T0224,urgent how to apply for new meter at Thakurli,new_connection
+T0225,"Hello, meter jal gaya hai in dombivli",meter_fault
+T0226,bill me extra charges laga diye at Thakurli,billing
+T0227,sir power cut in our building since last night flat 302,no_supply
+T0228,"hello, meter jal gaya hai pls resolve",meter_fault
+T0229,sir frequent power cuts in our society asap,no_supply
+T0230,NO SUPPLY AFTER THE STORM !!,no_supply
+T0231,please help power gone only in my flat,no_supply
+T0232,Kindly naya connection chahiye ghar ke liye pls resolve,new_connection
+T0233,sir bill not received this month pls resolve,billing
+T0234,please help change name on account since 2 days,other
+T0235,urgent meter reading is wrong in Dombivli,meter_fault
+T0236,urgent light gayi hai kab aayegi !!,no_supply
+T0237,sir meter box is broken !!,meter_fault
+T0238,Meter running even when main switch off flat 302,meter_fault
+T0239,BIJLI CHALI GAYI ABHI TAK NAHI AAYI PLEASE,no_supply
+T0240,kindly documents needed for new connection !!,new_connection
+T0241,"hello, need three phase connection for factory since 2 days",new_connection
+T0242,sir power cut in our building since last night in Dombivli,no_supply
+T0243,kindly bill aaya bahut zyada hai thank you,billing
+T0244,my bill is too high this month in Dombivli,billing
+T0245,kindly temporary connection for wedding function please,new_connection
+T0246,Urgent whole area has no power please,no_supply
+T0247,my bill is too high this month since 2 days,billing
+T0248,urgent meter not working in Dombivli,meter_fault
+T0249,Kindly online payment done but bill not updated pls resolve,billing
+T0250,Please help applied for connection 2 weeks ago no update,new_connection
+T0251,want to change my mobile number thank you,other
+T0252,Please help why my bill increased suddenly !!,billing
+T0253,urgent frequent power cuts in our society at Thakurli,no_supply
+T0254,"hello, how to download old bills !!",other
+T0255,"hello, bill ka amount galat hai please correct",billing
+T0256,sir power cut in our building since last night flat 302,no_supply
+T0257,new connection request status at Thakurli,new_connection
+T0258,sir whole area has no power,no_supply
+T0259,Please help bill ka amount galat hai please correct at thakurli,billing
+T0260,no supply after the storm pls resolve,no_supply
+T0261,urgent meter seal broken please check at Thakurli,meter_fault
+T0262,kindly online payment done but bill not updated asap,billing
+T0263,kindly online payment done but bill not updated please,billing
+T0264,kindly why my bill increased suddenly in Dombivli,billing
+T0265,Please help bill not received this month please,billing
+T0266,please help meter reading is wrong,meter_fault
+T0267,Bill ka amount galat hai please correct,billing
+T0268,kindly bill ka amount galat hai please correct in Dombivli,billing
+T0269,last month paid but still showing pending in Dombivli,billing
+T0270,STREET LIGHT NOT WORKING NEAR SCHOOL PLS RESOLVE,other
+T0271,meter display blank,meter_fault
+T0272,please help meter jal gaya hai flat 302,meter_fault
+T0273,Whole area has no power in dombivli,no_supply
+T0274,kindly last month paid but still showing pending flat 302,billing
+T0275,sir documents needed for new connection flat 302,new_connection
+T0276,kindly got double bill for same month,billing
+T0277,"hello, power gone only in my flat flat 302",no_supply
+T0278,Urgent complaint number not received,other
+T0279,Urgent light nahi hai 4 ghante se at thakurli,no_supply
+T0280,URGENT BILL NOT RECEIVED THIS MONTH PLEASE,billing
+T0281,Kindly how to download old bills thank you,other
+T0282,Power cut in our building since last night at thakurli,no_supply
+T0283,wire hanging low on road asap,other
+T0284,please help connection transfer to my name at Thakurli,new_connection
+T0285,sir temporary connection for wedding function please,new_connection
+T0286,kindly meter not working in Dombivli,meter_fault
+T0287,sir meter box is broken thank you,meter_fault
+T0288,naya connection chahiye ghar ke liye,new_connection
+T0289,staff was rude on phone at Thakurli,other
+T0290,URGENT GOT DOUBLE BILL FOR SAME MONTH !!,billing
+T0291,Please help transformer blast no light in lane please,no_supply
+T0292,sir connection transfer to my name in Dombivli,new_connection
+T0293,kindly light gayi hai kab aayegi in Dombivli,no_supply
+T0294,Meter reading is wrong thank you,meter_fault
+T0295,"hello, bill me extra charges laga diye in Dombivli",billing
+T0296,meter running even when main switch off asap,meter_fault
+T0297,kindly meter display blank please,meter_fault
+T0298,Want new connection for my shop at thakurli,new_connection
+T0299,please help how to apply for new meter in Dombivli,new_connection
+T0300,whole area has no power asap,no_supply
+T0301,"hello, meter seal broken please check please",meter_fault
+T0302,Meter not working at thakurli,meter_fault
+T0303,"hello, bill amount is wrong please check thank you",billing
+T0304,Urgent power gone only in my flat asap,no_supply
+T0305,Kindly bill ka amount galat hai please correct pls resolve,billing
+T0306,urgent reading not taken for 3 months asap,meter_fault
+T0307,"Hello, no supply after the storm since 2 days",no_supply
+T0308,"Hello, bill amount is wrong please check please",billing
+T0309,office timing kya hai thank you,other
+T0310,how to download old bills,other
+T0311,SIR TRANSFORMER BLAST NO LIGHT IN LANE,no_supply
+T0312,KINDLY NEW FLAT NEED ELECTRICITY CONNECTION PLEASE,new_connection
+T0313,urgent temporary connection for wedding function at Thakurli,new_connection
+T0314,Sir meter jumping very fast,meter_fault
+T0315,meter is showing error code at Thakurli,meter_fault
+T0316,kindly light nahi hai 4 ghante se flat 302,no_supply
+T0317,sir want to change my mobile number thank you,other
+T0318,PLEASE HELP BILL AMOUNT IS WRONG PLEASE CHECK,billing
+T0319,"hello, meter running even when main switch off please",meter_fault
+T0320,Sir no electricity since morning please,no_supply
+T0321,kindly power gone only in my flat,no_supply
+T0322,meter jal gaya hai asap,meter_fault
+T0323,how to apply for new meter asap,new_connection
+T0324,please help got double bill for same month asap,billing
+T0325,sir new connection request status at Thakurli,new_connection
+T0326,naya connection chahiye ghar ke liye pls resolve,new_connection
+T0327,please help want to give feedback thank you,other
+T0328,Why my bill increased suddenly since 2 days,billing
+T0329,WANT NEW CONNECTION FOR MY SHOP ASAP,new_connection
+T0330,please help why my bill increased suddenly asap,billing
+T0331,Urgent want to change my mobile number please,other
+T0332,why my bill increased suddenly since 2 days,billing
+T0333,Applied for connection 2 weeks ago no update pls resolve,new_connection
+T0334,sir why my bill increased suddenly,billing
+T0335,bill amount is wrong please check at Thakurli,billing
+T0336,please help bill me extra charges laga diye,billing
+T0337,"HELLO, METER IS SHOWING ERROR CODE IN DOMBIVLI",meter_fault
+T0338,whole area has no power please,no_supply
+T0339,METER READING IS WRONG PLEASE,meter_fault
+T0340,Urgent why my bill increased suddenly please,billing
+T0341,no electricity since morning in Dombivli,no_supply
+T0342,sir online payment done but bill not updated flat 302,billing
+T0343,"hello, got double bill for same month",billing
+T0344,solar panel net metering information pls resolve,other
+T0345,kindly want new connection for my shop flat 302,new_connection
+T0346,bill ka amount galat hai please correct,billing
+T0347,"hello, want new connection for my shop since 2 days",new_connection
+T0348,please help light nahi hai 4 ghante se asap,no_supply
+T0349,Kindly last month paid but still showing pending in dombivli,billing
+T0350,Please help need three phase connection for factory thank you,new_connection
+T0351,URGENT METER JAL GAYA HAI AT THAKURLI,meter_fault
+T0352,whole area has no power since 2 days,no_supply
+T0353,"hello, light gayi hai kab aayegi at Thakurli",no_supply
+T0354,Power cut in our building since last night at thakurli,no_supply
+T0355,"hello, want to give feedback",other
+T0356,urgent power cut in our building since last night since 2 days,no_supply
+T0357,Kindly reading not taken for 3 months,meter_fault
+T0358,meter seal broken please check in Dombivli,meter_fault
+T0359,urgent street light not working near school since 2 days,other
+T0360,"hello, online payment done but bill not updated at Thakurli",billing
+T0361,urgent bill amount is wrong please check since 2 days,billing
+T0362,please help bill me extra charges laga diye at Thakurli,billing
+T0363,meter box is broken,meter_fault
+T0364,sir how to download old bills since 2 days,other
+T0365,"Hello, need three phase connection for factory",new_connection
+T0366,bill amount is wrong please check flat 302,billing
+T0367,light nahi hai 4 ghante se thank you,no_supply
+T0368,urgent meter not working !!,meter_fault
+T0369,"hello, documents needed for new connection",new_connection
+T0370,light nahi hai 4 ghante se since 2 days,no_supply
+T0371,want new connection for my shop !!,new_connection
+T0372,please help connection transfer to my name flat 302,new_connection
+T0373,sir bill amount is wrong please check please,billing
+T0374,sir temporary connection for wedding function asap,new_connection
+T0375,Sir light gayi hai kab aayegi !!,no_supply
+T0376,Urgent whole area has no power in dombivli,no_supply
+T0377,Bill not received this month in dombivli,billing
+T0378,urgent naya connection chahiye ghar ke liye in Dombivli,new_connection
+T0379,Meter reading is wrong thank you,meter_fault
+T0380,Sir meter running even when main switch off thank you,meter_fault
+T0381,kindly office timing kya hai please,other
+T0382,"Hello, power cut in our building since last night in dombivli",no_supply
+T0383,please help power cut in our building since last night,no_supply
+T0384,sir transformer blast no light in lane since 2 days,no_supply
+T0385,please help why my bill increased suddenly flat 302,billing
+T0386,connection transfer to my name pls resolve,new_connection
+T0387,sir got double bill for same month thank you,billing
+T0388,Urgent solar panel net metering information pls resolve,other
+T0389,please help bill ka amount galat hai please correct flat 302,billing
+T0390,whole area has no power pls resolve,no_supply
+T0391,"hello, office timing kya hai since 2 days",other
+T0392,urgent bill aaya bahut zyada hai !!,billing
+T0393,kindly meter is showing error code please,meter_fault
+T0394,Sir light gayi hai kab aayegi,no_supply
+T0395,URGENT FREQUENT POWER CUTS IN OUR SOCIETY ASAP,no_supply
+T0396,last month paid but still showing pending flat 302,billing
+T0397,sir new connection request status asap,new_connection
+T0398,Meter seal broken please check please,meter_fault
+T0399,sir bill aaya bahut zyada hai at Thakurli,billing
+T0400,online payment done but bill not updated,billing
