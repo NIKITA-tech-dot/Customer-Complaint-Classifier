@@ -63,10 +63,10 @@ Customer-Complaint-Classifier system
 
 # How to Run the Project
 - Step 1: Clone the repository
-  git clone
+  git clone https://github.com/NIKITA-tech-dot/Abnormal-behaviors
 
 - Step 2: Navigate to the project folder
-  Customer-Complaint-Classifier
+   cd Customer-Complaint-Classifier
 
 - Step 3: Install the required libraries
   pip install streamlit, pandas, scikit-learn, matplotlib
