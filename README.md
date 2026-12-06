@@ -63,7 +63,7 @@ Customer-Complaint-Classifier system
 
 # How to Run the Project
 - Step 1: Clone the repository
-  git clone https://github.com/NIKITA-tech-dot/Abnormal-behaviors
+  git clone https://github.com/NIKITA-tech-dot/Customer-Complaint-Classifier
 
 - Step 2: Navigate to the project folder
    cd Customer-Complaint-Classifier
